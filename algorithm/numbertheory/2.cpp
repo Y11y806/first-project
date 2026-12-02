@@ -1,19 +1,19 @@
 #include <iostream>
 using namespace std;
-int F(int n){
+long long F(long long n){
     if(n==0) return 0;
     if(n==1) return 1;
     return F(n-1)+F(n-2);
 }
 int main(){
-    int T;
+    long long T;
     cin >> T;
-    for(int i=0;i<T;i++){
-        int num=0;
-        int n,m;
+    for(long long i=0;i<T;i++){
+        long long num=0;
+        long long n,m;
         cin >> n >> m;
-        for(int j=1;j<=n;j++){
-        int ans = F(j);
+        for(long long j=1;j<=n;j++){
+        long long ans = F(j);
             if(ans%m==0){
                 num++;
             }
